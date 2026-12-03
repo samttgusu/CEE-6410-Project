@@ -1,0 +1,50 @@
+ID,Name,Latitude,Longitude,Parking,Charging,Type,Parcels,Dfactor,Jfactor,Demand,Jobs
+S01,USU Taggart Student Center,41.7431598,-111.8140168,100,60,Campus,48,10,5,480,240
+S02,USU Richards Hall,41.7445365,-111.8076487,25,0,Campus,25,3,5,75,125
+S03,USU Library,41.7416141,-111.8092782,100,60,Campus,24,2,5,48,120
+S04,USU Aggie Village,41.7518633,-111.8055807,40,40,Student housing,35,40,0,1400,0
+S05,Meadowview,41.7208839,-111.8755166,40,30,Residential,51,3,0,153,0
+S06,Lundstrom Park,41.7549918,-111.7944286,20,10,Residential,67,3,0,201,0
+S07,Quail West Park,41.7369288,-111.7976522,20,0,Residential,37,3,0,111,0
+S08,Hyrum Gibbons Mount Logan Park,41.728406,-111.7993052,20,0,Residential,34,3,0,102,0
+S09,D Craig Aston Park,41.7557084,-111.8136145,40,20,Residential,47,3,0,141,0
+S10,USU East Campus / Logan Country Club,41.7439732,-111.7973,20,0,Campus,28,3,1,84,28
+S11,Creekside Dr,41.6951162,-111.8691818,30,20,Residential,155,3,0,465,0
+S12,Springs at Logan River,41.7006095,-111.8664426,80,50,Residential,102,3,0,306,0
+S13,Henry's Point - LDS Church,41.7189018,-111.8664809,40,30,Residential,55,3,0,165,0
+S14,River Hollow Park,41.7362874,-111.8114236,20,5,Residential,70,3,0,210,0
+S15,Sumac Park,41.7349146,-111.8091635,20,0,Residential,63,3,0,189,0
+S16,School 600S,41.7197617,-111.8577541,80,50,Institutional / mixed,51,1,1,51,51
+S17,Canyon Road Park,41.7382901,-111.8125462,20,20,Residential,53,3,0,159,0
+S18,Herm's Inn,41.7406023,-111.7987235,20,0,Institutional / mixed,45,1,1,45,45
+S19,Jens Johansen Park,41.7331284,-111.814083,20,10,Residential,85,3,0,255,0
+S20,East Center Street LDS Church,41.7310202,-111.8202671,15,0,Residential,82,3,0,246,0
+S21,Lynn and Merle Olsen Park,41.7314259,-111.827955,15,15,Residential,68,3,0,204,0
+S22,1000 W 1000 S - LDS Church,41.7135701,-111.8594131,50,30,Residential,28,3,0,84,0
+S23,100 West & Poplar Ave - Merlin Olsen Park,41.7295396,-111.8318792,15,15,Residential,81,3,0,243,0
+S24,Center Street Plaza,41.7322819,-111.8359411,60,60,Downtown / transit,56,4,1,224,56
+S25,Transit Center / Smith's,41.7402437,-111.8311257,60,60,Downtown / transit,56,4,1,224,56
+S26,Merlin Olsen Park,41.7295943,-111.8278618,15,15,Residential,78,3,0,234,0
+S27,Hope Community Garden,41.74891,-111.8446416,30,0,Residential,110,3,0,330,0
+S28,Whittier Community Center,41.73639,-111.8241394,20,20,Institutional / mixed,80,1,1,80,80
+S29,Bridgerland Park,41.7481299,-111.8374869,20,0,Residential,42,3,0,126,0
+S30,Logan Library / Logan City Hall,41.7365084,-111.8360493,60,60,Downtown / transit,37,4,1,148,37
+S31,Adams Park,41.7424564,-111.8223538,25,15,Residential,53,3,0,159,0
+S32,Logan High School,41.7293233,-111.8404612,100,50,Institutional / mixed,49,1,1,49,49
+S33,Seventh-day Adventist Church,41.7299221,-111.8496881,15,0,Residential,67,3,0,201,0
+S34,USU Maverik Stadium,41.7504457,-111.8135859,60,60,Campus,26,1,1,26,26
+S35,USU Veterinary Education,41.757457,-111.8047572,30,30,Campus,22,10,1,220,22
+S36,Jones Neighborhood Park,41.743773,-111.8450718,30,0,Residential,113,3,0,339,0
+S37,Ellis Elementary School,41.7371316,-111.843187,20,0,Institutional / mixed,76,1,1,76,76
+S38,Yorkshire Village,41.7643021,-111.8436293,50,0,Residential,92,3,0,276,0
+S39,Bridgerland Townhomes / LDS Church,41.7614428,-111.8440715,30,0,Residential,56,3,0,168,0
+S40,200 E 1000 N - Bench Park,41.7504586,-111.8295962,10,0,Residential,46,3,0,138,0
+S41,Morningside Park,41.7521556,-111.8220517,20,0,Residential,130,3,0,390,0
+S42,Factory Student Housing,41.748226,-111.8185551,40,40,Student housing,71,10,0,710,0
+S43,Intermountain Hospital,41.757229,-111.823169,20,20,Institutional / mixed,13,1,1,13,13
+S44,Riverwoods,41.7215633,-111.8321686,20,0,Institutional / mixed,18,1,1,18,18
+S45,Willow Park,41.7187226,-111.8489714,30,30,Residential,9,3,0,27,0
+S46,Bridgerland Technical College,41.7561509,-111.8495141,50,50,Institutional / mixed,32,1,1,32,32
+S47,Strata Apartments,41.6949776,-111.8579698,30,30,Residential,51,3,0,153,0
+S48,Blacksmith Fork,41.7038234,-111.8425116,30,30,Residential,71,3,0,213,0
+S49,Don Reese Park,41.7544921,-111.8435174,30,15,Residential,40,3,0,120,0

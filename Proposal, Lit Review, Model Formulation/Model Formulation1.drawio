@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="simple-hub-model" name="Simple hub model">
+    <mxGraphModel dx="2631" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="stage1" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=6;fillColor=#FFFFFF;strokeColor=#333333;fontSize=14;" value="&lt;b&gt;Potential Mobility Hub Locations&lt;/b&gt;" vertex="1">
+          <mxGeometry height="115" width="780" x="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;Car Ownership&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="-60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;High demand&lt;/b&gt;&lt;br&gt;trip starts and ends" vertex="1">
+          <mxGeometry height="55" width="155" x="315" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;Near transit&lt;/b&gt;&lt;br&gt;TRAX and bus stops" vertex="1">
+          <mxGeometry height="55" width="155" x="490" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-4" edge="1" parent="1" source="cand" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeColor=#333333;" target="o1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cand" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=13;" value="&lt;b&gt;Selected Mobility Hubs&lt;/b&gt;" vertex="1">
+          <mxGeometry height="44" width="180" x="200" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-21" edge="1" parent="1" source="stage2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;strokeColor=#333333;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="289.60240963855426" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stage2" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=6;fillColor=#FFFFFF;strokeColor=#333333;fontSize=13;" value="&lt;br&gt;&lt;div&gt;&lt;b&gt;MILP Model&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Maximize Mobility Access&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="130" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="o1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;Hub map&lt;/b&gt;&lt;br&gt;selected sites" vertex="1">
+          <mxGeometry height="55" width="160" x="534" y="149.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="stage1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#333333;" target="cand">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="cand" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#333333;" target="stage2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-1" parent="1" style="text;whiteSpace=wrap;html=1;fillColor=#FFE599;rotation=0;align=center;" value="&lt;div align=&quot;center&quot;&gt;&lt;b&gt;Stage 1&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;Micromobility Hub Site Selection&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="185" width="165" x="777.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-3" parent="1" style="text;whiteSpace=wrap;html=1;fillColor=#FFCC99;rotation=0;align=center;" value="&lt;div align=&quot;center&quot;&gt;&lt;b&gt;Stage 2&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;b&gt;EScooter/E-Bike&amp;nbsp;&lt;br&gt;Fleet Optimization&lt;/b&gt;" vertex="1">
+          <mxGeometry height="267" width="165" x="777.5" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;Walking distance&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="130" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-14" edge="1" parent="1" source="e4Lk4FVAtl1rsAu59rTl-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeColor=#333333;" target="stage2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;Fleet Size&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="-110" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-15" edge="1" parent="1" source="e4Lk4FVAtl1rsAu59rTl-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeColor=#333333;" target="stage2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;Capacity of Hub&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="-110" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-16" edge="1" parent="1" source="e4Lk4FVAtl1rsAu59rTl-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeColor=#333333;" target="stage2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;div&gt;&lt;b&gt;Demand at Hub&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Peak&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="-110" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-19" edge="1" parent="1" source="e4Lk4FVAtl1rsAu59rTl-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;strokeColor=#333333;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="207.61445783132558" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;div&gt;&lt;b&gt;Demand at Hub&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Off Peak&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="130" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;b&gt;Truck Capacity&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="300" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-18" edge="1" parent="1" source="e4Lk4FVAtl1rsAu59rTl-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;strokeColor=#333333;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="377.5" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4Lk4FVAtl1rsAu59rTl-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;fontSize=12;" value="&lt;div&gt;&lt;b&gt;Number of Scooters/bikes&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;at Hubs&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="160" x="520" y="259" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

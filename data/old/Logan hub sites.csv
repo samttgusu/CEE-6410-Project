@@ -1,0 +1,51 @@
+﻿ID,Name,Latitude,Longitude,Parking,Charging,Type
+S01,USU Taggart Student Center,41.7431598,-111.8140168,100,60,Campus
+S02,USU Richards Hall,41.7445365,-111.8076487,25,0,Campus
+S03,USU Library,41.7416141,-111.8092782,100,60,Campus
+S04,USU Aggie Village,41.7518633,-111.8055807,40,40,Student housing
+S05,Meadowview,41.7208839,-111.8755166,40,30,Residential
+S06,Lundstrom Park,41.7549918,-111.7944286,20,10,Residential
+S07,Quail West Park,41.7369288,-111.7976522,20,0,Residential
+S08,Hyrum Gibbons Mount Logan Park,41.7284060,-111.7993052,20,0,Residential
+S09,D Craig Aston Park,41.7557084,-111.8136145,40,20,Residential
+S10,USU East Campus / Logan Country Club,41.7439732,-111.7973000,20,0,Campus
+S11,Creekside Dr,41.6951162,-111.8691818,30,20,Residential
+S12,Springs at Logan River,41.7006095,-111.8664426,80,50,Residential
+S13,Henry's Point - LDS Church,41.7189018,-111.8664809,40,30,Residential
+S14,River Hollow Park,41.7362874,-111.8114236,20,5,Residential
+S15,Sumac Park,41.7349146,-111.8091635,20,0,Residential
+S16,School 600S,41.7197617,-111.8577541,80,50,Institutional / mixed
+S17,Canyon Road Park,41.7382901,-111.8125462,20,20,Residential
+S18,Herm's Inn,41.7406023,-111.7987235,20,0,Institutional / mixed
+S19,Jens Johansen Park,41.7331284,-111.8140830,20,10,Residential
+S20,East Center Street LDS Church,41.7310202,-111.8202671,15,0,Residential
+S21,Lynn and Merle Olsen Park,41.7314259,-111.8279550,15,15,Residential
+S22,1000 W 1000 S - LDS Church,41.7135701,-111.8594131,50,30,Residential
+S23,100 West & Poplar Ave - Merlin Olsen Park,41.7295396,-111.8318792,15,15,Residential
+S24,Center Street Plaza,41.7322819,-111.8359411,60,60,Downtown / transit
+S25,Transit Center / Smith's,41.7402437,-111.8311257,60,60,Downtown / transit
+S26,Merlin Olsen Park,41.7295943,-111.8278618,15,15,Residential
+S27,Hope Community Garden,41.7489100,-111.8446416,30,0,Residential
+S28,Whittier Community Center,41.7363900,-111.8241394,20,20,Institutional / mixed
+S29,Bridgerland Park,41.7481299,-111.8374869,20,0,Residential
+S30,Logan Library / Logan City Hall,41.7365084,-111.8360493,60,60,Downtown / transit
+S31,Adams Park,41.7424564,-111.8223538,25,15,Residential
+S32,Logan High School,41.7293233,-111.8404612,100,50,Institutional / mixed
+S33,Seventh-day Adventist Church,41.7299221,-111.8496881,15,0,Residential
+S34,USU Maverik Stadium,41.7504457,-111.8135859,60,60,Campus
+S35,USU Veterinary Education,41.7574570,-111.8047572,30,30,Campus
+S36,Jones Neighborhood Park,41.7437730,-111.8450718,30,0,Residential
+S37,Ellis Elementary School,41.7371316,-111.8431870,20,0,Institutional / mixed
+S38,Yorkshire Village,41.7643021,-111.8436293,50,0,Student housing
+S39,Bridgerland Townhomes / LDS Church,41.7614428,-111.8440715,30,0,Student housing
+S40,200 E 1000 N - Bench Park,41.7504586,-111.8295962,10,0,Residential
+S41,Morningside Park,41.7521556,-111.8220517,20,0,Residential
+S42,Factory Student Housing,41.7482260,-111.8185551,40,40,Student housing
+S43,Intermountain Hospital,41.7572290,-111.8231690,20,20,Institutional / mixed
+S44,Riverwoods,41.7215633,-111.8321686,20,0,Institutional / mixed
+S45,Willow Park,41.7187226,-111.8489714,30,30,Residential
+S46,Bridgerland Technical College,41.7561509,-111.8495141,50,50,Institutional / mixed
+S47,Strata Apartments,41.6949776,-111.8579698,30,30,Student housing
+S48,Blacksmith Fork,41.7038234,-111.8425116,30,30,Residential
+S49,Don Reese Park,41.7544921,-111.8435174,30,15,Residential
+,,,,,,
