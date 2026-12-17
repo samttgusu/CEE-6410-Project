@@ -1,0 +1,866 @@
+B 3 C o m p i l a t i o n
+B 128 Include File Summary
+B 141 Equation Listing    SOLVE MaxRes Using MIP From line 96
+D 144 Obj_Z1
+D 149 Obj_Z2
+D 154 BudgetCon
+B 160 Column Listing      SOLVE MaxRes Using MIP From line 96
+E 163 H
+E 185 Z1
+E 192 Z2
+B 200 Range Statistics    SOLVE MaxRes Using MIP From line 96
+B 211 Model Statistics    SOLVE MaxRes Using MIP From line 96
+B 229 Solution Report     SOLVE MaxRes Using MIP From line 96
+F 266 Obj_Z1
+F 267 Obj_Z2
+F 268 BudgetCon
+G 274 H
+G 330 Z1
+G 331 Z2
+B 342 Equation Listing    SOLVE MaxJobs Using MIP From line 100
+D 345 Obj_Z1
+D 350 Obj_Z2
+D 355 BudgetCon
+B 361 Column Listing      SOLVE MaxJobs Using MIP From line 100
+E 364 H
+E 386 Z1
+E 393 Z2
+B 401 Range Statistics    SOLVE MaxJobs Using MIP From line 100
+B 412 Model Statistics    SOLVE MaxJobs Using MIP From line 100
+B 430 Solution Report     SOLVE MaxJobs Using MIP From line 100
+F 467 Obj_Z1
+F 468 Obj_Z2
+F 469 BudgetCon
+G 475 H
+G 531 Z1
+G 532 Z2
+B 543 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 546 Obj_Eps
+D 551 Obj_Z1
+D 556 Obj_Z2
+D 561 BudgetCon
+D 566 EpsCon_Z2
+B 572 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 575 H
+E 597 Z1
+E 605 Z2
+E 614 Z_aug
+B 622 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 633 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 653 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 690 Obj_Eps
+F 691 Obj_Z1
+F 692 Obj_Z2
+F 693 BudgetCon
+F 694 EpsCon_Z2
+G 702 H
+G 758 Z1
+G 759 Z2
+G 760 Z_aug
+B 772 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 775 Obj_Eps
+D 780 Obj_Z1
+D 785 Obj_Z2
+D 790 BudgetCon
+D 795 EpsCon_Z2
+B 801 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 804 H
+E 826 Z1
+E 834 Z2
+E 843 Z_aug
+B 851 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 862 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 882 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 919 Obj_Eps
+F 920 Obj_Z1
+F 921 Obj_Z2
+F 922 BudgetCon
+F 923 EpsCon_Z2
+G 931 H
+G 987 Z1
+G 988 Z2
+G 989 Z_aug
+B 1001 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 1004 Obj_Eps
+D 1009 Obj_Z1
+D 1014 Obj_Z2
+D 1019 BudgetCon
+D 1024 EpsCon_Z2
+B 1030 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 1033 H
+E 1055 Z1
+E 1063 Z2
+E 1072 Z_aug
+B 1080 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 1091 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 1111 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 1148 Obj_Eps
+F 1149 Obj_Z1
+F 1150 Obj_Z2
+F 1151 BudgetCon
+F 1152 EpsCon_Z2
+G 1160 H
+G 1216 Z1
+G 1217 Z2
+G 1218 Z_aug
+B 1230 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 1233 Obj_Eps
+D 1238 Obj_Z1
+D 1243 Obj_Z2
+D 1248 BudgetCon
+D 1253 EpsCon_Z2
+B 1259 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 1262 H
+E 1284 Z1
+E 1292 Z2
+E 1301 Z_aug
+B 1309 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 1320 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 1340 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 1377 Obj_Eps
+F 1378 Obj_Z1
+F 1379 Obj_Z2
+F 1380 BudgetCon
+F 1381 EpsCon_Z2
+G 1389 H
+G 1445 Z1
+G 1446 Z2
+G 1447 Z_aug
+B 1459 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 1462 Obj_Eps
+D 1467 Obj_Z1
+D 1472 Obj_Z2
+D 1477 BudgetCon
+D 1482 EpsCon_Z2
+B 1488 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 1491 H
+E 1513 Z1
+E 1521 Z2
+E 1530 Z_aug
+B 1538 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 1549 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 1569 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 1606 Obj_Eps
+F 1607 Obj_Z1
+F 1608 Obj_Z2
+F 1609 BudgetCon
+F 1610 EpsCon_Z2
+G 1618 H
+G 1674 Z1
+G 1675 Z2
+G 1676 Z_aug
+B 1688 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 1691 Obj_Eps
+D 1696 Obj_Z1
+D 1701 Obj_Z2
+D 1706 BudgetCon
+D 1711 EpsCon_Z2
+B 1717 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 1720 H
+E 1742 Z1
+E 1750 Z2
+E 1759 Z_aug
+B 1767 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 1778 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 1798 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 1835 Obj_Eps
+F 1836 Obj_Z1
+F 1837 Obj_Z2
+F 1838 BudgetCon
+F 1839 EpsCon_Z2
+G 1847 H
+G 1903 Z1
+G 1904 Z2
+G 1905 Z_aug
+B 1917 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 1920 Obj_Eps
+D 1925 Obj_Z1
+D 1930 Obj_Z2
+D 1935 BudgetCon
+D 1940 EpsCon_Z2
+B 1946 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 1949 H
+E 1971 Z1
+E 1979 Z2
+E 1988 Z_aug
+B 1996 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 2007 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 2027 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 2064 Obj_Eps
+F 2065 Obj_Z1
+F 2066 Obj_Z2
+F 2067 BudgetCon
+F 2068 EpsCon_Z2
+G 2076 H
+G 2132 Z1
+G 2133 Z2
+G 2134 Z_aug
+B 2146 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 2149 Obj_Eps
+D 2154 Obj_Z1
+D 2159 Obj_Z2
+D 2164 BudgetCon
+D 2169 EpsCon_Z2
+B 2175 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 2178 H
+E 2200 Z1
+E 2208 Z2
+E 2217 Z_aug
+B 2225 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 2236 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 2256 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 2293 Obj_Eps
+F 2294 Obj_Z1
+F 2295 Obj_Z2
+F 2296 BudgetCon
+F 2297 EpsCon_Z2
+G 2305 H
+G 2361 Z1
+G 2362 Z2
+G 2363 Z_aug
+B 2375 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 2378 Obj_Eps
+D 2383 Obj_Z1
+D 2388 Obj_Z2
+D 2393 BudgetCon
+D 2398 EpsCon_Z2
+B 2404 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 2407 H
+E 2429 Z1
+E 2437 Z2
+E 2446 Z_aug
+B 2454 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 2465 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 2485 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 2522 Obj_Eps
+F 2523 Obj_Z1
+F 2524 Obj_Z2
+F 2525 BudgetCon
+F 2526 EpsCon_Z2
+G 2534 H
+G 2590 Z1
+G 2591 Z2
+G 2592 Z_aug
+B 2604 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 2607 Obj_Eps
+D 2612 Obj_Z1
+D 2617 Obj_Z2
+D 2622 BudgetCon
+D 2627 EpsCon_Z2
+B 2633 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 2636 H
+E 2658 Z1
+E 2666 Z2
+E 2675 Z_aug
+B 2683 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 2694 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 2714 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 2751 Obj_Eps
+F 2752 Obj_Z1
+F 2753 Obj_Z2
+F 2754 BudgetCon
+F 2755 EpsCon_Z2
+G 2763 H
+G 2819 Z1
+G 2820 Z2
+G 2821 Z_aug
+B 2833 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 2836 Obj_Eps
+D 2841 Obj_Z1
+D 2846 Obj_Z2
+D 2851 BudgetCon
+D 2856 EpsCon_Z2
+B 2862 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 2865 H
+E 2887 Z1
+E 2895 Z2
+E 2904 Z_aug
+B 2912 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 2923 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 2943 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 2980 Obj_Eps
+F 2981 Obj_Z1
+F 2982 Obj_Z2
+F 2983 BudgetCon
+F 2984 EpsCon_Z2
+G 2992 H
+G 3048 Z1
+G 3049 Z2
+G 3050 Z_aug
+B 3062 Equation Listing    SOLVE MaxRes Using MIP From line 96
+D 3065 Obj_Z1
+D 3070 Obj_Z2
+D 3075 BudgetCon
+B 3081 Column Listing      SOLVE MaxRes Using MIP From line 96
+E 3084 H
+E 3105 Z1
+E 3112 Z2
+B 3120 Range Statistics    SOLVE MaxRes Using MIP From line 96
+B 3131 Model Statistics    SOLVE MaxRes Using MIP From line 96
+B 3149 Solution Report     SOLVE MaxRes Using MIP From line 96
+F 3186 Obj_Z1
+F 3187 Obj_Z2
+F 3188 BudgetCon
+G 3194 H
+G 3236 Z1
+G 3237 Z2
+B 3248 Equation Listing    SOLVE MaxJobs Using MIP From line 100
+D 3251 Obj_Z1
+D 3256 Obj_Z2
+D 3261 BudgetCon
+B 3267 Column Listing      SOLVE MaxJobs Using MIP From line 100
+E 3270 H
+E 3291 Z1
+E 3298 Z2
+B 3306 Range Statistics    SOLVE MaxJobs Using MIP From line 100
+B 3317 Model Statistics    SOLVE MaxJobs Using MIP From line 100
+B 3335 Solution Report     SOLVE MaxJobs Using MIP From line 100
+F 3372 Obj_Z1
+F 3373 Obj_Z2
+F 3374 BudgetCon
+G 3380 H
+G 3422 Z1
+G 3423 Z2
+B 3434 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 3437 Obj_Eps
+D 3442 Obj_Z1
+D 3447 Obj_Z2
+D 3452 BudgetCon
+D 3457 EpsCon_Z2
+B 3463 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 3466 H
+E 3487 Z1
+E 3495 Z2
+E 3504 Z_aug
+B 3512 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 3523 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 3543 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 3580 Obj_Eps
+F 3581 Obj_Z1
+F 3582 Obj_Z2
+F 3583 BudgetCon
+F 3584 EpsCon_Z2
+G 3592 H
+G 3634 Z1
+G 3635 Z2
+G 3636 Z_aug
+B 3648 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 3651 Obj_Eps
+D 3656 Obj_Z1
+D 3661 Obj_Z2
+D 3666 BudgetCon
+D 3671 EpsCon_Z2
+B 3677 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 3680 H
+E 3701 Z1
+E 3709 Z2
+E 3718 Z_aug
+B 3726 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 3737 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 3757 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 3794 Obj_Eps
+F 3795 Obj_Z1
+F 3796 Obj_Z2
+F 3797 BudgetCon
+F 3798 EpsCon_Z2
+G 3806 H
+G 3848 Z1
+G 3849 Z2
+G 3850 Z_aug
+B 3862 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 3865 Obj_Eps
+D 3870 Obj_Z1
+D 3875 Obj_Z2
+D 3880 BudgetCon
+D 3885 EpsCon_Z2
+B 3891 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 3894 H
+E 3915 Z1
+E 3923 Z2
+E 3932 Z_aug
+B 3940 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 3951 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 3971 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 4008 Obj_Eps
+F 4009 Obj_Z1
+F 4010 Obj_Z2
+F 4011 BudgetCon
+F 4012 EpsCon_Z2
+G 4020 H
+G 4062 Z1
+G 4063 Z2
+G 4064 Z_aug
+B 4076 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 4079 Obj_Eps
+D 4084 Obj_Z1
+D 4089 Obj_Z2
+D 4094 BudgetCon
+D 4099 EpsCon_Z2
+B 4105 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 4108 H
+E 4129 Z1
+E 4137 Z2
+E 4146 Z_aug
+B 4154 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 4165 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 4185 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 4222 Obj_Eps
+F 4223 Obj_Z1
+F 4224 Obj_Z2
+F 4225 BudgetCon
+F 4226 EpsCon_Z2
+G 4234 H
+G 4276 Z1
+G 4277 Z2
+G 4278 Z_aug
+B 4290 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 4293 Obj_Eps
+D 4298 Obj_Z1
+D 4303 Obj_Z2
+D 4308 BudgetCon
+D 4313 EpsCon_Z2
+B 4319 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 4322 H
+E 4343 Z1
+E 4351 Z2
+E 4360 Z_aug
+B 4368 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 4379 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 4399 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 4436 Obj_Eps
+F 4437 Obj_Z1
+F 4438 Obj_Z2
+F 4439 BudgetCon
+F 4440 EpsCon_Z2
+G 4448 H
+G 4490 Z1
+G 4491 Z2
+G 4492 Z_aug
+B 4504 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 4507 Obj_Eps
+D 4512 Obj_Z1
+D 4517 Obj_Z2
+D 4522 BudgetCon
+D 4527 EpsCon_Z2
+B 4533 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 4536 H
+E 4557 Z1
+E 4565 Z2
+E 4574 Z_aug
+B 4582 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 4593 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 4613 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 4650 Obj_Eps
+F 4651 Obj_Z1
+F 4652 Obj_Z2
+F 4653 BudgetCon
+F 4654 EpsCon_Z2
+G 4662 H
+G 4704 Z1
+G 4705 Z2
+G 4706 Z_aug
+B 4718 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 4721 Obj_Eps
+D 4726 Obj_Z1
+D 4731 Obj_Z2
+D 4736 BudgetCon
+D 4741 EpsCon_Z2
+B 4747 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 4750 H
+E 4771 Z1
+E 4779 Z2
+E 4788 Z_aug
+B 4796 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 4807 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 4827 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 4864 Obj_Eps
+F 4865 Obj_Z1
+F 4866 Obj_Z2
+F 4867 BudgetCon
+F 4868 EpsCon_Z2
+G 4876 H
+G 4918 Z1
+G 4919 Z2
+G 4920 Z_aug
+B 4932 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 4935 Obj_Eps
+D 4940 Obj_Z1
+D 4945 Obj_Z2
+D 4950 BudgetCon
+D 4955 EpsCon_Z2
+B 4961 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 4964 H
+E 4985 Z1
+E 4993 Z2
+E 5002 Z_aug
+B 5010 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 5021 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 5041 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 5078 Obj_Eps
+F 5079 Obj_Z1
+F 5080 Obj_Z2
+F 5081 BudgetCon
+F 5082 EpsCon_Z2
+G 5090 H
+G 5132 Z1
+G 5133 Z2
+G 5134 Z_aug
+B 5146 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 5149 Obj_Eps
+D 5154 Obj_Z1
+D 5159 Obj_Z2
+D 5164 BudgetCon
+D 5169 EpsCon_Z2
+B 5175 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 5178 H
+E 5199 Z1
+E 5207 Z2
+E 5216 Z_aug
+B 5224 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 5235 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 5255 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 5292 Obj_Eps
+F 5293 Obj_Z1
+F 5294 Obj_Z2
+F 5295 BudgetCon
+F 5296 EpsCon_Z2
+G 5304 H
+G 5346 Z1
+G 5347 Z2
+G 5348 Z_aug
+B 5360 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 5363 Obj_Eps
+D 5368 Obj_Z1
+D 5373 Obj_Z2
+D 5378 BudgetCon
+D 5383 EpsCon_Z2
+B 5389 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 5392 H
+E 5413 Z1
+E 5421 Z2
+E 5430 Z_aug
+B 5438 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 5449 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 5469 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 5506 Obj_Eps
+F 5507 Obj_Z1
+F 5508 Obj_Z2
+F 5509 BudgetCon
+F 5510 EpsCon_Z2
+G 5518 H
+G 5560 Z1
+G 5561 Z2
+G 5562 Z_aug
+B 5574 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 5577 Obj_Eps
+D 5582 Obj_Z1
+D 5587 Obj_Z2
+D 5592 BudgetCon
+D 5597 EpsCon_Z2
+B 5603 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 5606 H
+E 5627 Z1
+E 5635 Z2
+E 5644 Z_aug
+B 5652 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 5663 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 5683 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 5720 Obj_Eps
+F 5721 Obj_Z1
+F 5722 Obj_Z2
+F 5723 BudgetCon
+F 5724 EpsCon_Z2
+G 5732 H
+G 5774 Z1
+G 5775 Z2
+G 5776 Z_aug
+B 5788 Equation Listing    SOLVE MaxRes Using MIP From line 96
+D 5791 Obj_Z1
+D 5796 Obj_Z2
+D 5801 BudgetCon
+B 5807 Column Listing      SOLVE MaxRes Using MIP From line 96
+E 5810 H
+E 5830 Z1
+E 5837 Z2
+B 5845 Range Statistics    SOLVE MaxRes Using MIP From line 96
+B 5856 Model Statistics    SOLVE MaxRes Using MIP From line 96
+B 5874 Solution Report     SOLVE MaxRes Using MIP From line 96
+F 5911 Obj_Z1
+F 5912 Obj_Z2
+F 5913 BudgetCon
+G 5919 H
+G 5940 Z1
+G 5941 Z2
+B 5952 Equation Listing    SOLVE MaxJobs Using MIP From line 100
+D 5955 Obj_Z1
+D 5960 Obj_Z2
+D 5965 BudgetCon
+B 5971 Column Listing      SOLVE MaxJobs Using MIP From line 100
+E 5974 H
+E 5994 Z1
+E 6001 Z2
+B 6009 Range Statistics    SOLVE MaxJobs Using MIP From line 100
+B 6020 Model Statistics    SOLVE MaxJobs Using MIP From line 100
+B 6038 Solution Report     SOLVE MaxJobs Using MIP From line 100
+F 6075 Obj_Z1
+F 6076 Obj_Z2
+F 6077 BudgetCon
+G 6083 H
+G 6104 Z1
+G 6105 Z2
+B 6116 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 6119 Obj_Eps
+D 6124 Obj_Z1
+D 6129 Obj_Z2
+D 6134 BudgetCon
+D 6139 EpsCon_Z2
+B 6145 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 6148 H
+E 6168 Z1
+E 6176 Z2
+E 6185 Z_aug
+B 6193 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 6204 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 6224 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 6261 Obj_Eps
+F 6262 Obj_Z1
+F 6263 Obj_Z2
+F 6264 BudgetCon
+F 6265 EpsCon_Z2
+G 6273 H
+G 6294 Z1
+G 6295 Z2
+G 6296 Z_aug
+B 6308 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 6311 Obj_Eps
+D 6316 Obj_Z1
+D 6321 Obj_Z2
+D 6326 BudgetCon
+D 6331 EpsCon_Z2
+B 6337 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 6340 H
+E 6360 Z1
+E 6368 Z2
+E 6377 Z_aug
+B 6385 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 6396 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 6416 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 6453 Obj_Eps
+F 6454 Obj_Z1
+F 6455 Obj_Z2
+F 6456 BudgetCon
+F 6457 EpsCon_Z2
+G 6465 H
+G 6486 Z1
+G 6487 Z2
+G 6488 Z_aug
+B 6500 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 6503 Obj_Eps
+D 6508 Obj_Z1
+D 6513 Obj_Z2
+D 6518 BudgetCon
+D 6523 EpsCon_Z2
+B 6529 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 6532 H
+E 6552 Z1
+E 6560 Z2
+E 6569 Z_aug
+B 6577 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 6588 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 6608 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 6645 Obj_Eps
+F 6646 Obj_Z1
+F 6647 Obj_Z2
+F 6648 BudgetCon
+F 6649 EpsCon_Z2
+G 6657 H
+G 6678 Z1
+G 6679 Z2
+G 6680 Z_aug
+B 6692 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 6695 Obj_Eps
+D 6700 Obj_Z1
+D 6705 Obj_Z2
+D 6710 BudgetCon
+D 6715 EpsCon_Z2
+B 6721 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 6724 H
+E 6744 Z1
+E 6752 Z2
+E 6761 Z_aug
+B 6769 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 6780 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 6800 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 6837 Obj_Eps
+F 6838 Obj_Z1
+F 6839 Obj_Z2
+F 6840 BudgetCon
+F 6841 EpsCon_Z2
+G 6849 H
+G 6870 Z1
+G 6871 Z2
+G 6872 Z_aug
+B 6884 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 6887 Obj_Eps
+D 6892 Obj_Z1
+D 6897 Obj_Z2
+D 6902 BudgetCon
+D 6907 EpsCon_Z2
+B 6913 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 6916 H
+E 6936 Z1
+E 6944 Z2
+E 6953 Z_aug
+B 6961 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 6972 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 6992 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 7029 Obj_Eps
+F 7030 Obj_Z1
+F 7031 Obj_Z2
+F 7032 BudgetCon
+F 7033 EpsCon_Z2
+G 7041 H
+G 7062 Z1
+G 7063 Z2
+G 7064 Z_aug
+B 7076 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 7079 Obj_Eps
+D 7084 Obj_Z1
+D 7089 Obj_Z2
+D 7094 BudgetCon
+D 7099 EpsCon_Z2
+B 7105 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 7108 H
+E 7128 Z1
+E 7136 Z2
+E 7145 Z_aug
+B 7153 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 7164 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 7184 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 7221 Obj_Eps
+F 7222 Obj_Z1
+F 7223 Obj_Z2
+F 7224 BudgetCon
+F 7225 EpsCon_Z2
+G 7233 H
+G 7254 Z1
+G 7255 Z2
+G 7256 Z_aug
+B 7268 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 7271 Obj_Eps
+D 7276 Obj_Z1
+D 7281 Obj_Z2
+D 7286 BudgetCon
+D 7291 EpsCon_Z2
+B 7297 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 7300 H
+E 7320 Z1
+E 7328 Z2
+E 7337 Z_aug
+B 7345 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 7356 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 7376 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 7413 Obj_Eps
+F 7414 Obj_Z1
+F 7415 Obj_Z2
+F 7416 BudgetCon
+F 7417 EpsCon_Z2
+G 7425 H
+G 7446 Z1
+G 7447 Z2
+G 7448 Z_aug
+B 7460 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 7463 Obj_Eps
+D 7468 Obj_Z1
+D 7473 Obj_Z2
+D 7478 BudgetCon
+D 7483 EpsCon_Z2
+B 7489 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 7492 H
+E 7512 Z1
+E 7520 Z2
+E 7529 Z_aug
+B 7537 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 7548 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 7568 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 7605 Obj_Eps
+F 7606 Obj_Z1
+F 7607 Obj_Z2
+F 7608 BudgetCon
+F 7609 EpsCon_Z2
+G 7617 H
+G 7638 Z1
+G 7639 Z2
+G 7640 Z_aug
+B 7652 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 7655 Obj_Eps
+D 7660 Obj_Z1
+D 7665 Obj_Z2
+D 7670 BudgetCon
+D 7675 EpsCon_Z2
+B 7681 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 7684 H
+E 7704 Z1
+E 7712 Z2
+E 7721 Z_aug
+B 7729 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 7740 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 7760 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 7797 Obj_Eps
+F 7798 Obj_Z1
+F 7799 Obj_Z2
+F 7800 BudgetCon
+F 7801 EpsCon_Z2
+G 7809 H
+G 7830 Z1
+G 7831 Z2
+G 7832 Z_aug
+B 7844 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 7847 Obj_Eps
+D 7852 Obj_Z1
+D 7857 Obj_Z2
+D 7862 BudgetCon
+D 7867 EpsCon_Z2
+B 7873 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 7876 H
+E 7896 Z1
+E 7904 Z2
+E 7913 Z_aug
+B 7921 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 7932 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 7952 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 7989 Obj_Eps
+F 7990 Obj_Z1
+F 7991 Obj_Z2
+F 7992 BudgetCon
+F 7993 EpsCon_Z2
+G 8001 H
+G 8022 Z1
+G 8023 Z2
+G 8024 Z_aug
+B 8036 Equation Listing    SOLVE EpsModel Using MIP From line 106
+D 8039 Obj_Eps
+D 8044 Obj_Z1
+D 8049 Obj_Z2
+D 8054 BudgetCon
+D 8059 EpsCon_Z2
+B 8065 Column Listing      SOLVE EpsModel Using MIP From line 106
+E 8068 H
+E 8088 Z1
+E 8096 Z2
+E 8105 Z_aug
+B 8113 Range Statistics    SOLVE EpsModel Using MIP From line 106
+B 8124 Model Statistics    SOLVE EpsModel Using MIP From line 106
+B 8144 Solution Report     SOLVE EpsModel Using MIP From line 106
+F 8181 Obj_Eps
+F 8182 Obj_Z1
+F 8183 Obj_Z2
+F 8184 BudgetCon
+F 8185 EpsCon_Z2
+G 8193 H
+G 8214 Z1
+G 8215 Z2
+G 8216 Z_aug
+B 8228 E x e c u t i o n
+I 8228 Results
+I 8268 BuiltHubs

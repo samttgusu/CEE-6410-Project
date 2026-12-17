@@ -1,0 +1,3713 @@
+
+--- Job Project.gms Start 12/16/26 18:07:29 54.6.0 38ab6eeb WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\GAMS\54\gmsprmNT.txt
+--- GAMS Parameters defined
+    Input "C:\Users\samto\OneDrive - USU\CEE6410\CEE6410 Project\Project\Project.gms"
+    PageSize 0
+    ScrDir "C:\Users\samto\OneDrive - USU\CEE6410\CEE6410 Project\Project\225i\"
+    SysDir C:\GAMS\54\
+    LogOption 3
+    AppendLog 1
+    ErrMsg 1
+    ErrorLog 99
+    IDE 1
+    LstTitleLeftAligned 1
+Licensee: Course License                                 G260818+0003Ac-GEN
+          Utah State University                                     DCE5615
+          225i\gamslice.dat
+          1d9a2824-f32d-4897
+          node:88380905 mem:32 cores:8 ipport:50504 v:2                    
+          Course license for use within the course and related course work
+          The time-limited license stops working on : Jun 14, 2027
+System information: 8 physical cores and 32 Gb physical memory detected
+GAMS 54.6.0   Copyright (C) 1987-2026 GAMS Development. All rights reserved
+--- Starting compilation
+--- Project.gms(23) 3 Mb
+--- call gdxxrw.exe HubData.xlsx par=HubData rng=Sheet1!A1:Q50 rdim=1 cdim=1 ignoreColumns=B,G trace=0
+--- Project.gms(26) 3 Mb
+--- GDXin=C:\Users\samto\OneDrive - USU\CEE6410\CEE6410 Project\Project\HubData.gdx
+--- GDX File ($gdxIn) C:\Users\samto\OneDrive - USU\CEE6410\CEE6410 Project\Project\HubData.gdx
+--- Project.gms(125) 3 Mb
+--- Starting execution: elapsed 0:00:01.615
+--- Project.gms(85) 4 Mb
+--- Generating MIP model MaxRes
+--- Project.gms(96) 4 Mb
+--- LOOPS sc = S1_CityWide
+---   3 rows  51 columns  117 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.000E+05, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:01.660
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 0
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Found incumbent of value 0.000000 after 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 4 columns.
+MIP Presolve added 8 rows and 8 columns.
+Reduced MIP has 8 rows, 55 columns, and 74 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 7 rows and 7 columns.
+MIP Presolve added 8 rows and 8 columns.
+Reduced MIP has 9 rows, 56 columns, and 77 nonzeros.
+Reduced MIP has 47 binaries, 9 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 1 rows, 48 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6655.964269                 H(S39)        BudgetCon slack
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            0.0000    10111.0000              --- 
+Found incumbent of value 0.000000 after 0.02 sec. (0.34 ticks)
+*     0+    0                         6329.0000    10111.0000            59.76%
+Found incumbent of value 6329.000000 after 0.02 sec. (0.34 ticks)
+      0     0     6655.9643     1     6329.0000     6655.9643        1    5.17%
+*     0+    0                         6632.0000     6655.9643             0.36%
+Found incumbent of value 6632.000000 after 0.02 sec. (0.40 ticks)
+      0     0     6645.5873     3     6632.0000     Covers: 1        5    0.20%
+      0     0        cutoff           6632.0000                      6     --- 
+Elapsed time = 0.03 sec. (0.50 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (0.50 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (0.50 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.05sec (det. 0.50 ticks)
+
+
+Proven optimal solution
+MIP Solution:         6632.000000    (6 iterations, 0 nodes)
+
+Best possible:        6632.000000
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model MaxRes
+--- Solver did not provide marginals for model MaxRes
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:01.870
+--- Project.gms(85) 4 Mb
+--- Generating MIP model MaxJobs
+--- Project.gms(100) 4 Mb
+--- LOOPS sc = S1_CityWide
+---   3 rows  51 columns  117 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.000E+05, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:01.873
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Found incumbent of value 0.000000 after 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 1 rows and 35 columns.
+MIP Presolve added 1 rows and 1 columns.
+Reduced MIP has 2 rows, 17 columns, and 19 nonzeros.
+Reduced MIP has 15 binaries, 2 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.04 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 1 rows and 1 columns.
+MIP Presolve added 1 rows and 1 columns.
+Reduced MIP has 2 rows, 17 columns, and 19 nonzeros.
+Reduced MIP has 15 binaries, 2 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.02 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 1 rows and 1 columns.
+Reduced LP has 1 rows, 16 columns, and 16 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1             917.092554                 H(S16)        BudgetCon slack
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.01 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            0.0000     1074.0000              --- 
+Found incumbent of value 0.000000 after 0.00 sec. (0.09 ticks)
+*     0+    0                          886.0000     1074.0000            21.22%
+Found incumbent of value 886.000000 after 0.00 sec. (0.09 ticks)
+      0     0      917.0926     1      886.0000      917.0926        1    3.51%
+*     0+    0                          913.0000      917.0926             0.45%
+Found incumbent of value 913.000000 after 0.00 sec. (0.11 ticks)
+      0     0      916.4983     2      913.0000       Cuts: 4        5    0.38%
+      0     0        cutoff            913.0000                     11     --- 
+Elapsed time = 0.00 sec. (0.19 ticks, tree = 0.01 MB)
+
+Clique cuts applied:  1
+Cover cuts applied:  1
+Implied bound cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.19 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.19 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.19 ticks)
+
+
+Proven optimal solution
+MIP Solution:          913.000000    (11 iterations, 0 nodes)
+
+Best possible:         913.000000
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model MaxJobs
+--- Solver did not provide marginals for model MaxJobs
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:01.941
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g0
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.200E+01, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:01.943
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.14 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.18 ticks)
+Probing time = 0.00 sec. (0.02 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.11 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6655.966469                     Z2           Obj_Z2 artif
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.40 ticks)
+*     0+    0                         6300.0338    10111.1042            60.49%
+Found incumbent of value 6300.033800 after 0.00 sec. (0.40 ticks)
+      0     0     6655.9665     1     6300.0338     6655.9665        2    5.65%
+*     0+    0                         6632.0022     6655.9665             0.36%
+Found incumbent of value 6632.002200 after 0.00 sec. (0.46 ticks)
+      0     0     6645.5895     4     6632.0022     Covers: 1        6    0.20%
+      0     0        cutoff           6632.0022                      7     --- 
+Elapsed time = 0.02 sec. (0.57 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.58 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.58 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.58 ticks)
+
+
+Proven optimal solution
+MIP Solution:         6632.002200    (7 iterations, 0 nodes)
+
+Best possible:        6632.002200
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:01.997
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g1
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.111E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:01.999
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.14 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6640.386745                 H(S01)           Obj_Z2 artif
+     3            6620.442188                 H(S31)                 H(S39)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.38 ticks)
+*     0+    0                         6425.0262    10111.1042            57.37%
+Found incumbent of value 6425.026200 after 0.00 sec. (0.38 ticks)
+      0     0     6620.4422     2     6425.0262     6620.4422        3    3.04%
+*     0+    0                         6512.0178     6620.4422             1.66%
+Found incumbent of value 6512.017800 after 0.00 sec. (0.46 ticks)
+      0     0     6616.6076     3     6512.0178       Cuts: 7        7    1.61%
+      0     0     6583.0710     3     6512.0178       Cuts: 4       12    1.09%
+*     0+    0                         6581.0147     6583.0710             0.03%
+Found incumbent of value 6581.014700 after 0.00 sec. (0.74 ticks)
+
+Flow cuts applied:  1
+Mixed integer rounding cuts applied:  3
+Zero-half cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.76 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.76 ticks)
+
+--- MIP status (102): integer optimal, tolerance.
+--- Cplex Time: 0.02sec (det. 0.76 ticks)
+
+
+Solution satisfies tolerances
+MIP Solution:         6581.014700    (12 iterations, 0 nodes)
+
+Best possible:        6581.249457
+Absolute gap:            0.234757
+Relative gap:            0.000036
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.060
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g2
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.002E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.062
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6624.980129                 H(S01)           Obj_Z2 artif
+     3            6571.280002                 H(S02)                 H(S39)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.39 ticks)
+*     0+    0                         6425.0262    10111.1042            57.37%
+Found incumbent of value 6425.026200 after 0.00 sec. (0.39 ticks)
+      0     0     6571.2800     2     6425.0262     6571.2800        3    2.28%
+*     0+    0                         6502.0227     6571.2800             1.07%
+Found incumbent of value 6502.022700 after 0.00 sec. (0.45 ticks)
+      0     0     6559.6913     7     6502.0227       Cuts: 7        9    0.89%
+      0     0     6545.1669     8     6502.0227       Cuts: 7       13    0.66%
+Detecting symmetries...
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 4 rows and 35 columns.
+Aggregator did 1 substitutions.
+Reduced MIP has 5 rows, 21 columns, and 36 nonzeros.
+Reduced MIP has 17 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.05 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 5 rows, 21 columns, and 36 nonzeros.
+Reduced MIP has 17 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.03 ticks)
+Represolve time = 0.00 sec. (0.13 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Tried aggregator 1 time.
+LP Presolve eliminated 3 rows and 3 columns.
+Reduced LP has 7 rows, 18 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.002569                 H(S39)        BudgetCon slack
+     2            6624.980129                 H(S01)           Obj_Z2 artif
+     3            6595.768875                 H(S17)               v0 slack
+     4            6585.925843                     Z2               r4 slack
+     5            6581.210959                 H(S10)               v1 slack
+     6            6551.128730                 H(S31)                 H(S39)
+     7            6546.653704                 H(S28)               m2 slack
+     8            6546.090857                 H(S37)                 H(S10)
+     9            6545.166945                 H(S02)               m3 slack
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         6502.0227     6530.6771             0.44%
+Found incumbent of value 6502.022700 after 0.02 sec. (0.99 ticks)
+      0     0     6545.1669     8     6502.0227     6530.6771       22    0.44%
+      0     0     6542.0509    10     6502.0227       Cuts: 7       27    0.44%
+      0     0     6536.9291     3     6502.0227       Cuts: 7       29    0.44%
+      0     0     6535.4861     7     6502.0227       Cuts: 3       33    0.44%
+      0     0     6535.2259     8     6502.0227       Cuts: 8       36    0.44%
+      0     0     6528.9723     8     6502.0227       Cuts: 4       42    0.41%
+Detecting symmetries...
+      0     0     6527.5786     8     6502.0227     Covers: 1       44    0.39%
+      0     0        cutoff           6502.0227     6502.0227       44    0.00%
+Elapsed time = 0.05 sec. (1.55 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  2
+Mixed integer rounding cuts applied:  4
+Zero-half cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (1.56 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (1.56 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.05sec (det. 1.56 ticks)
+
+
+Proven optimal solution
+MIP Solution:         6502.022700    (44 iterations, 0 nodes)
+
+Best possible:        6502.022700
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.153
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g3
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.893E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.157
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6606.063152                 H(S28)           Obj_Z2 artif
+     3            6523.855807                 H(S48)                 H(S39)
+     4            6499.896955                 H(S01)                 H(S28)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.38 ticks)
+*     0+    0                         5760.0374    10111.1042            75.54%
+Found incumbent of value 5760.037400 after 0.00 sec. (0.38 ticks)
+      0     0     6499.8970     2     5760.0374     6499.8970        4   12.84%
+*     0+    0                         6389.0303     6499.8970             1.74%
+Found incumbent of value 6389.030300 after 0.00 sec. (0.47 ticks)
+      0     0     6494.3376     5     6389.0303       Cuts: 8        8    1.65%
+*     0+    0                         6419.0303     6494.3376             1.17%
+Found incumbent of value 6419.030300 after 0.00 sec. (0.62 ticks)
+      0     0     6486.9634     6     6419.0303       Cuts: 8       10    1.06%
+Detecting symmetries...
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 4 rows and 33 columns.
+Aggregator did 1 substitutions.
+Reduced MIP has 5 rows, 23 columns, and 39 nonzeros.
+Reduced MIP has 19 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 5 rows, 23 columns, and 39 nonzeros.
+Reduced MIP has 19 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.03 ticks)
+Represolve time = 0.00 sec. (0.16 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+Clique table members: 1.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Tried aggregator 1 time.
+LP Presolve eliminated 3 rows and 3 columns.
+Reduced LP has 6 rows, 20 columns, and 79 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            7216.582743                 H(S06)               m1 slack
+     2            6595.152538                 H(S01)        BudgetCon slack
+     3            6513.851618                 H(S48)                 H(S06)
+     4            6496.907262                 H(S28)           Obj_Z2 artif
+     5            6489.619567                 H(S02)               m3 slack
+     6            6489.000145                 H(S37)               v0 slack
+     7            6486.963399                 H(S17)                 H(S02)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         6419.0303     6477.8852             0.92%
+Found incumbent of value 6419.030300 after 0.01 sec. (1.06 ticks)
+      0     0     6486.9634     6     6419.0303     6477.8852       17    0.92%
+      0     0     6474.9415     5     6419.0303      Cuts: 11       30    0.87%
+      0     0     6467.6814     9     6419.0303       Cuts: 8       40    0.76%
+      0     0     6460.5510    10     6419.0303    GUBcuts: 1       43    0.65%
+      0     0     6460.1653    12     6419.0303       Cuts: 4       50    0.64%
+      0     0     6453.8620     9     6419.0303       Cuts: 5       56    0.54%
+Detecting symmetries...
+      0     0     6450.2263    11     6419.0303       Cuts: 7       60    0.49%
+      0     0     6445.0500    14     6419.0303       Cuts: 3       62    0.41%
+      0     0     6441.5958    13     6419.0303       Cuts: 3       64    0.35%
+      0     0        cutoff           6419.0303     6419.0303       64    0.00%
+Elapsed time = 0.03 sec. (1.96 ticks, tree = 0.01 MB)
+
+GUB cover cuts applied:  1
+Cover cuts applied:  4
+Mixed integer rounding cuts applied:  4
+Zero-half cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (1.96 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (1.96 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.03sec (det. 1.96 ticks)
+
+
+Proven optimal solution
+MIP Solution:         6419.030300    (64 iterations, 0 nodes)
+
+Best possible:        6419.030300
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.230
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g4
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 3.784E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.232
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6575.245624                 H(S37)           Obj_Z2 artif
+     3            6423.864773                 H(S17)                 H(S39)
+     4            6418.263814                 H(S01)                 H(S37)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.38 ticks)
+*     0+    0                         5358.0389    10111.1042            88.71%
+Found incumbent of value 5358.038900 after 0.00 sec. (0.38 ticks)
+      0     0     6418.2638     3     5358.0389     6418.2638        4   19.79%
+*     0+    0                         5925.0418     6418.2638             8.32%
+Found incumbent of value 5925.041800 after 0.00 sec. (0.46 ticks)
+      0     0     6388.8258     6     5925.0418       Cuts: 6        8    7.83%
+*     0+    0                         6220.0467     6388.8258             2.71%
+Found incumbent of value 6220.046700 after 0.00 sec. (0.63 ticks)
+      0     0     6371.4182    10     6220.0467       Cuts: 6       13    2.43%
+*     0+    0                         6341.0387     6371.4182             0.48%
+Found incumbent of value 6341.038700 after 0.00 sec. (0.86 ticks)
+Detecting symmetries...
+      0     0        cutoff           6341.0387                     17     --- 
+Elapsed time = 0.02 sec. (5.89 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  2
+Mixed integer rounding cuts applied:  2
+Zero-half cuts applied:  2
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (5.89 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (5.89 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.03sec (det. 5.89 ticks)
+
+
+Proven optimal solution
+MIP Solution:         6341.038700    (17 iterations, 0 nodes)
+
+Best possible:        6341.038700
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.291
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g5
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 4.675E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.294
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6534.778134                 H(S02)           Obj_Z2 artif
+     3            6349.895918                 H(S17)                 H(S39)
+     4            6322.909759                 H(S01)                 H(S02)
+     5            6304.953217                 H(S15)                 H(S17)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.05 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.38 ticks)
+*     0+    0                         5303.0469    10111.1042            90.67%
+Found incumbent of value 5303.046900 after 0.00 sec. (0.38 ticks)
+      0     0     6304.9532     4     5303.0469     6304.9532        5   18.89%
+*     0+    0                         5661.0543     6304.9532            11.37%
+Found incumbent of value 5661.054300 after 0.00 sec. (0.46 ticks)
+*     0+    0                         6139.0521     6304.9532             2.70%
+Found incumbent of value 6139.052100 after 0.00 sec. (0.50 ticks)
+      0     0     6251.7945     8     6139.0521       Cuts: 6       14    1.84%
+      0     0     6198.9237     3     6139.0521       Cuts: 7       22    0.98%
+*     0+    0                         6143.0469     6198.9237             0.91%
+Found incumbent of value 6143.046900 after 0.00 sec. (0.87 ticks)
+Detecting symmetries...
+*     0+    0                         6147.0473     6198.9237             0.84%
+Found incumbent of value 6147.047300 after 0.02 sec. (1.96 ticks)
+      0     0        cutoff           6147.0473     6147.0473       22    0.00%
+Elapsed time = 0.02 sec. (1.97 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+Mixed integer rounding cuts applied:  3
+Zero-half cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (1.97 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (1.97 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 1.97 ticks)
+
+
+Proven optimal solution
+MIP Solution:         6147.047300    (22 iterations, 0 nodes)
+
+Best possible:        6147.047300
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.359
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g6
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.566E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.361
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6485.032656                 H(S10)           Obj_Z2 artif
+     3            6132.810465                 H(S14)                 H(S39)
+     4            6109.900828                 H(S18)                 H(S10)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.38 ticks)
+*     0+    0                         4091.0565    10111.1042           147.15%
+Found incumbent of value 4091.056500 after 0.00 sec. (0.38 ticks)
+      0     0     6109.9008     3     4091.0565     6109.9008        4   49.35%
+*     0+    0                         5983.0566     6109.9008             2.12%
+Found incumbent of value 5983.056600 after 0.00 sec. (0.45 ticks)
+      0     0     6081.0978     3     5983.0566       Cuts: 6        8    1.64%
+      0     0     6035.7640     5     5983.0566       Cuts: 5       11    0.88%
+*     0+    0                         5992.0566     6035.7640             0.73%
+Found incumbent of value 5992.056600 after 0.00 sec. (0.71 ticks)
+Detecting symmetries...
+
+Repeating presolve.
+Tried aggregator 2 times.
+MIP Presolve eliminated 3 rows and 37 columns.
+Aggregator did 2 substitutions.
+Reduced MIP has 5 rows, 18 columns, and 28 nonzeros.
+Reduced MIP has 13 binaries, 5 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.05 ticks)
+Probing fixed 0 vars, tightened 1 bounds.
+Probing time = 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 5 rows, 18 columns, and 28 nonzeros.
+Reduced MIP has 13 binaries, 5 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.02 ticks)
+Represolve time = 0.00 sec. (0.12 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+Clique table members: 2.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Tried aggregator 1 time.
+LP Presolve eliminated 3 rows and 3 columns.
+Reduced LP has 6 rows, 15 columns, and 39 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6222.196246                 H(S06)        BudgetCon slack
+     2            6087.108634                 H(S18)           Obj_Z2 artif
+     3            6080.638217                 H(S14)                 H(S06)
+     4            6051.066255                 H(S36)               r3 slack
+     5            6043.843510                 H(S40)                 H(S14)
+     6            6043.405585                 H(S35)                 H(S36)
+     7            6041.817796                 H(S10)               m0 slack
+     8            6035.764005                     Z2               m2 slack
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         5992.0566     6035.7640             0.73%
+Found incumbent of value 5992.056600 after 0.02 sec. (0.99 ticks)
+      0     0     6035.7640     5     5992.0566     6035.7640       19    0.73%
+      0     0     6034.2684     9     5992.0566       Cuts: 3       21    0.70%
+      0     0     6032.0266     8     5992.0566    MIRcuts: 2       23    0.67%
+      0     0     6030.6842     7     5992.0566       Cuts: 2       25    0.64%
+      0     0     6029.2021    10     5992.0566       Cuts: 3       27    0.62%
+      0     0     6028.8892    12     5992.0566    MIRcuts: 2       29    0.61%
+Detecting symmetries...
+      0     0     6028.5189     8     5992.0566       Cuts: 2       30    0.61%
+      0     0     6024.5356    11     5992.0566       Cuts: 3       31    0.54%
+      0     0     6022.4143    13     5992.0566    MIRcuts: 2       32    0.51%
+      0     0     6012.0568    10     5992.0566    MIRcuts: 1       33    0.33%
+      0     0     6012.0568     7     5992.0566   ZeroHalf: 1       34    0.33%
+      0     0     6006.0568    10     5992.0566   ZeroHalf: 1       35    0.23%
+      0     0     6006.0568    12     5992.0566   ZeroHalf: 1       36    0.23%
+      0     0        cutoff           5992.0566     5992.0566       36    0.00%
+Elapsed time = 0.02 sec. (2.08 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+Mixed integer rounding cuts applied:  6
+Zero-half cuts applied:  3
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (2.08 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (2.08 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 2.08 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5992.056600    (36 iterations, 0 nodes)
+
+Best possible:        5992.056600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.429
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g7
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 6.457E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.433
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6362.354852                 H(S24)           Obj_Z2 artif
+     3            5680.332123                 H(S36)                 H(S39)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.38 ticks)
+*     0+    0                         2855.0648    10111.1042           254.15%
+Found incumbent of value 2855.064800 after 0.00 sec. (0.38 ticks)
+      0     0     5680.3321     3     2855.0648     5680.3321        3   98.96%
+*     0+    0                         5132.0672     5680.3321            10.68%
+Found incumbent of value 5132.067200 after 0.02 sec. (0.45 ticks)
+*     0+    0                         5431.0672     5680.3321             4.59%
+Found incumbent of value 5431.067200 after 0.02 sec. (0.48 ticks)
+      0     0     5615.3166     6     5431.0672       Cuts: 5        6    3.39%
+*     0+    0                         5550.0650     5615.3166             1.18%
+Found incumbent of value 5550.065000 after 0.02 sec. (0.77 ticks)
+      0     0     5593.2559     3     5550.0650       Cuts: 5       11    0.78%
+*     0+    0                         5559.0650     5593.2559             0.62%
+Found incumbent of value 5559.065000 after 0.02 sec. (1.13 ticks)
+
+Mixed integer rounding cuts applied:  6
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (1.13 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (1.13 ticks)
+
+--- MIP status (102): integer optimal, tolerance.
+--- Cplex Time: 0.02sec (det. 1.13 ticks)
+
+
+Solution satisfies tolerances
+MIP Solution:         5559.065000    (11 iterations, 0 nodes)
+
+Best possible:        5559.168206
+Absolute gap:            0.103206
+Relative gap:            0.000019
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.505
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g8
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 7.348E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.509
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 56 columns, and 91 nonzeros.
+Reduced MIP has 47 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.17 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 57 columns, and 94 nonzeros.
+Reduced MIP has 47 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Clique table members: 2.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 49 columns, and 65 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6656.068469                 H(S39)        BudgetCon slack
+     2            6206.726579                 H(S03)           Obj_Z2 artif
+     3            4908.999030                 H(S11)                 H(S39)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.00 sec. (0.39 ticks)
+*     0+    0                         2925.0759    10111.1042           245.67%
+Found incumbent of value 2925.075900 after 0.00 sec. (0.39 ticks)
+      0     0     4908.9990     2     2925.0759     4908.9990        3   67.82%
+*     0+    0                         4206.0753     4908.9990            16.71%
+Found incumbent of value 4206.075300 after 0.00 sec. (0.47 ticks)
+      0     0     4869.0330     3     4206.0753       Cuts: 6        5   15.76%
+*     0+    0                         4808.0736     4869.0330             1.27%
+Found incumbent of value 4808.073600 after 0.00 sec. (0.63 ticks)
+      0     0     4846.6265     3     4808.0736       Cuts: 7       10    0.80%
+      0     0        cutoff           4808.0736     4808.0736       10    0.00%
+Elapsed time = 0.05 sec. (0.96 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+Mixed integer rounding cuts applied:  4
+Zero-half cuts applied:  2
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.05 sec. (0.96 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.05 sec. (0.96 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.05sec (det. 0.96 ticks)
+
+
+Proven optimal solution
+MIP Solution:         4808.073600    (10 iterations, 0 nodes)
+
+Best possible:        4808.073600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.604
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g9
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.239E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.607
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 4 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 55 columns, and 89 nonzeros.
+Reduced MIP has 46 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1459.083800 after 0.00 sec. (0.16 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 6 rows and 6 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 10 rows, 56 columns, and 92 nonzeros.
+Reduced MIP has 46 binaries, 10 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 8 rows and 8 columns.
+Reduced LP has 2 rows, 48 columns, and 63 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6508.188340                 H(S35)        BudgetCon slack
+     2            3992.890093                 H(S03)           Obj_Z2 artif
+     3            3952.086659                 H(S24)                 H(S35)
+     4            3951.621781                 H(S42)                 H(S03)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1459.0838    10111.1042           592.98%
+Found incumbent of value 1459.083800 after 0.02 sec. (0.38 ticks)
+*     0+    0                         1597.0838    10111.1042           533.10%
+Found incumbent of value 1597.083800 after 0.02 sec. (0.38 ticks)
+      0     0     3951.6218     2     1597.0838     3951.6218        4  147.43%
+*     0+    0                         3729.0826     3951.6218             5.97%
+Found incumbent of value 3729.082600 after 0.02 sec. (0.45 ticks)
+*     0+    0                         3836.0826     3951.6218             3.01%
+Found incumbent of value 3836.082600 after 0.02 sec. (0.48 ticks)
+      0     0     3843.3631     2     3836.0826       Cuts: 2       11    0.19%
+      0     0        cutoff           3836.0826     3836.0826       11    0.00%
+Elapsed time = 0.11 sec. (0.92 ticks, tree = 0.01 MB)
+
+Lift and project cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.11 sec. (0.92 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.11 sec. (0.92 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.11sec (det. 0.92 ticks)
+
+
+Proven optimal solution
+MIP Solution:         3836.082600    (11 iterations, 0 nodes)
+
+Best possible:        3836.082600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.761
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S1_CityWide
+---       grid = g10
+---   5 rows  52 columns  121 non-zeroes
+---   49 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 9.130E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.765
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 5 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 9 rows, 54 columns, and 87 nonzeros.
+Reduced MIP has 45 binaries, 8 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.13 ticks)
+Found incumbent of value 1534.091300 after 0.00 sec. (0.30 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 5 rows and 5 columns.
+MIP Presolve added 7 rows and 7 columns.
+Reduced MIP has 11 rows, 56 columns, and 94 nonzeros.
+Reduced MIP has 45 binaries, 11 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Clique table members: 6.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 9 rows and 9 columns.
+Reduced LP has 2 rows, 47 columns, and 61 nonzeros.
+Presolve time = 0.00 sec. (0.02 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6397.496563                 H(S17)        BudgetCon slack
+     2            4430.158440                 H(S46)           Obj_Z2 artif
+     3            1821.094670                 H(S04)                 H(S17)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.04 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1534.0913    10111.1042           559.09%
+Found incumbent of value 1534.091300 after 0.02 sec. (0.52 ticks)
+      0     0     1821.0947     3     1534.0913     1821.0947        3   18.71%
+      0     0     1760.6125     3     1534.0913       Cuts: 6        7   14.77%
+      0     0     1703.3854     4     1534.0913       Cuts: 7       11   11.04%
+      0     0        cutoff           1534.0913     1534.0913       11    0.00%
+Elapsed time = 0.03 sec. (0.78 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  2
+Flow cuts applied:  2
+Mixed integer rounding cuts applied:  1
+Zero-half cuts applied:  1
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (0.78 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (0.78 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.03sec (det. 0.78 ticks)
+
+
+Proven optimal solution
+MIP Solution:         1534.091300    (11 iterations, 0 nodes)
+
+Best possible:        1534.091300
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.844
+--- Project.gms(85) 4 Mb
+--- Generating MIP model MaxRes
+--- Project.gms(96) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---   3 rows  37 columns  86 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.000E+05, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.848
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Found incumbent of value 0.000000 after 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 1 rows and 3 columns.
+MIP Presolve added 4 rows and 4 columns.
+Reduced MIP has 5 rows, 38 columns, and 48 nonzeros.
+Reduced MIP has 33 binaries, 5 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.07 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 3 rows and 3 columns.
+MIP Presolve added 4 rows and 4 columns.
+Reduced MIP has 6 rows, 39 columns, and 51 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 5 rows and 5 columns.
+Reduced LP has 1 rows, 34 columns, and 34 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.300414                 H(S01)        BudgetCon slack
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.02 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                            0.0000     7777.0000              --- 
+Found incumbent of value 0.000000 after 0.00 sec. (0.21 ticks)
+*     0+    0                         5683.0000     7777.0000            36.85%
+Found incumbent of value 5683.000000 after 0.00 sec. (0.21 ticks)
+      0     0     6033.3004     1     5683.0000     6033.3004        1    6.16%
+*     0+    0                         5938.0000     6033.3004             1.60%
+Found incumbent of value 5938.000000 after 0.00 sec. (0.25 ticks)
+*     0+    0                         5978.0000     6033.3004             0.93%
+Found incumbent of value 5978.000000 after 0.00 sec. (0.27 ticks)
+      0     0     6006.4783     1     5978.0000       Cuts: 2        2    0.48%
+      0     0     5998.3259     2     5978.0000       Cuts: 2        7    0.34%
+      0     0        cutoff           5978.0000     5978.0000        7    0.00%
+Elapsed time = 0.02 sec. (0.40 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.40 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.40 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.03sec (det. 0.40 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5978.000000    (7 iterations, 0 nodes)
+
+Best possible:        5978.000000
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model MaxRes
+--- Solver did not provide marginals for model MaxRes
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.914
+--- Project.gms(85) 4 Mb
+--- Generating MIP model MaxJobs
+--- Project.gms(100) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---   3 rows  37 columns  86 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.000E+05, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.917
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Found incumbent of value 0.000000 after 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 1 rows and 29 columns.
+MIP Presolve modified 4 coefficients.
+Reduced MIP has 1 rows, 8 columns, and 8 nonzeros.
+Reduced MIP has 8 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.02 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 1 rows, 8 columns, and 8 nonzeros.
+Reduced MIP has 8 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.01 ticks)
+Probing time = 0.00 sec. (0.00 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+No LP presolve or aggregator reductions.
+Presolve time = 0.00 sec. (0.00 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1             815.726370                 H(S32)        BudgetCon slack
+Root relaxation solution time = 0.00 sec. (0.00 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                          633.0000      858.0000            35.55%
+Found incumbent of value 633.000000 after 0.00 sec. (0.04 ticks)
+*     0+    0                          801.0000      858.0000             7.12%
+Found incumbent of value 801.000000 after 0.00 sec. (0.04 ticks)
+      0     0      815.7264     1      801.0000      815.7264        1    1.84%
+      0     0      811.1854     1      801.0000      Fract: 1        3    1.27%
+*     0+    0                          810.0000      811.1854             0.15%
+Found incumbent of value 810.000000 after 0.00 sec. (0.07 ticks)
+      0     0        cutoff            810.0000                      3     --- 
+Elapsed time = 0.00 sec. (0.07 ticks, tree = 0.01 MB)
+
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.07 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.07 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.07 ticks)
+
+
+Proven optimal solution
+MIP Solution:          810.000000    (3 iterations, 0 nodes)
+
+Best possible:         810.000000
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model MaxJobs
+--- Solver did not provide marginals for model MaxJobs
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.974
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g0
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.620E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:02.977
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 38 columns, and 59 nonzeros.
+Reduced MIP has 33 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 39 columns, and 62 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 35 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.386214                 H(S01)        BudgetCon slack
+     2            6014.901382                 H(S38)           Obj_Z2 artif
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.24 ticks)
+*     0+    0                         5702.0262     7777.0858            36.39%
+Found incumbent of value 5702.026200 after 0.00 sec. (0.24 ticks)
+      0     0     6014.9014     2     5702.0262     6014.9014        2    5.49%
+*     0+    0                         5978.0262     6014.9014             0.62%
+Found incumbent of value 5978.026200 after 0.00 sec. (0.28 ticks)
+      0     0     5984.2507     1     5978.0262       Cuts: 2        6    0.10%
+      0     0        cutoff           5978.0262                      9     --- 
+Elapsed time = 0.02 sec. (0.38 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  2
+Flow cuts applied:  1
+Mixed integer rounding cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.38 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.38 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.38 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5978.026200    (9 iterations, 0 nodes)
+
+Best possible:        5978.026200
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.048
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g1
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 3.168E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.051
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 38 columns, and 59 nonzeros.
+Reduced MIP has 33 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 39 columns, and 62 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 35 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.386214                 H(S01)        BudgetCon slack
+     2            5997.000025                 H(S29)           Obj_Z2 artif
+     3            5995.050359                 H(S28)                 H(S01)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.02 sec. (0.24 ticks)
+*     0+    0                         5702.0387     7777.0858            36.39%
+Found incumbent of value 5702.038700 after 0.02 sec. (0.24 ticks)
+      0     0     5995.0504     2     5702.0387     5995.0504        3    5.14%
+*     0+    0                         5932.0342     5995.0504             1.06%
+Found incumbent of value 5932.034200 after 0.02 sec. (0.28 ticks)
+      0     0     5974.7349     6     5932.0342       Cuts: 6        8    0.72%
+      0     0     5967.3338     5     5932.0342       Cuts: 2       12    0.60%
+      0     0        cutoff           5932.0342     5932.0342       12    0.00%
+Elapsed time = 0.02 sec. (0.47 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  3
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.47 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.47 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.47 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5932.034200    (12 iterations, 0 nodes)
+
+Best possible:        5932.034200
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.114
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g2
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 3.716E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.117
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 38 columns, and 59 nonzeros.
+Reduced MIP has 33 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 39 columns, and 62 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 35 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.386214                 H(S01)        BudgetCon slack
+     2            5971.670323                 H(S31)           Obj_Z2 artif
+     3            5967.686358                 H(S37)                 H(S01)
+     4            5967.488228                 H(S29)                 H(S31)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.24 ticks)
+*     0+    0                         5702.0387     7777.0858            36.39%
+Found incumbent of value 5702.038700 after 0.00 sec. (0.24 ticks)
+      0     0     5967.4882     2     5702.0387     5967.4882        4    4.66%
+*     0+    0                         5870.0418     5967.4882             1.66%
+Found incumbent of value 5870.041800 after 0.00 sec. (0.28 ticks)
+      0     0     5946.0109     3     5870.0418       Cuts: 4        8    1.29%
+*     0+    0                         5927.0387     5946.0109             0.32%
+Found incumbent of value 5927.038700 after 0.00 sec. (0.39 ticks)
+      0     0        cutoff           5927.0387                     10     --- 
+Elapsed time = 0.00 sec. (0.46 ticks, tree = 0.01 MB)
+
+Clique cuts applied:  2
+Cover cuts applied:  2
+Mixed integer rounding cuts applied:  3
+Zero-half cuts applied:  2
+Gomory fractional cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.47 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.47 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.47 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5927.038700    (10 iterations, 0 nodes)
+
+Best possible:        5927.038700
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.179
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g3
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 4.264E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.182
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 38 columns, and 59 nonzeros.
+Reduced MIP has 33 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 39 columns, and 62 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 35 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.386214                 H(S01)        BudgetCon slack
+     2            5945.039229                 H(S28)           Obj_Z2 artif
+     3            5945.005341                 H(S31)                 H(S01)
+     4            5933.597697                 H(S02)                 H(S28)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.24 ticks)
+*     0+    0                         5112.0431     7777.0858            52.13%
+Found incumbent of value 5112.043100 after 0.00 sec. (0.24 ticks)
+      0     0     5933.5977     2     5112.0431     5933.5977        4   16.07%
+*     0+    0                         5844.0463     5933.5977             1.53%
+Found incumbent of value 5844.046300 after 0.00 sec. (0.28 ticks)
+*     0+    0                         5848.0467     5933.5977             1.46%
+Found incumbent of value 5848.046700 after 0.00 sec. (0.30 ticks)
+      0     0     5923.9128     3     5848.0467       Cuts: 7        6    1.30%
+      0     0     5902.4397     5     5848.0467      Cuts: 11       12    0.93%
+      0     0        cutoff           5848.0467     5848.0467       12    0.00%
+Elapsed time = 0.02 sec. (0.54 ticks, tree = 0.01 MB)
+
+Clique cuts applied:  1
+Cover cuts applied:  4
+Mixed integer rounding cuts applied:  2
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.54 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.54 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.54 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5848.046700    (12 iterations, 0 nodes)
+
+Best possible:        5848.046700
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.246
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g4
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 4.812E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.249
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 38 columns, and 59 nonzeros.
+Reduced MIP has 33 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 39 columns, and 62 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 35 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.386214                 H(S01)        BudgetCon slack
+     2            5901.245610                 H(S02)           Obj_Z2 artif
+     3            5898.276490                 H(S31)                 H(S01)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.24 ticks)
+*     0+    0                         2962.0506     7777.0858           162.56%
+Found incumbent of value 2962.050600 after 0.00 sec. (0.24 ticks)
+      0     0     5898.2765     2     2962.0506     5898.2765        3   99.13%
+*     0+    0                         5786.0543     5898.2765             1.94%
+Found incumbent of value 5786.054300 after 0.00 sec. (0.28 ticks)
+      0     0     5878.6809     5     5786.0543       Cuts: 7        9    1.60%
+      0     0     5839.3508     1     5786.0543       Cuts: 6       15    0.92%
+*     0+    0                         5794.0495     5839.3508             0.78%
+Found incumbent of value 5794.049500 after 0.02 sec. (0.55 ticks)
+      0     0        cutoff           5794.0495     5794.0495       15    0.00%
+Elapsed time = 0.02 sec. (0.58 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+Implied bound cuts applied:  1
+Mixed integer rounding cuts applied:  3
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.58 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.58 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.58 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5794.049500    (15 iterations, 0 nodes)
+
+Best possible:        5794.049500
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.310
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g5
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.360E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.314
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 38 columns, and 59 nonzeros.
+Reduced MIP has 33 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 39 columns, and 62 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Clique table members: 1.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 35 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.386214                 H(S01)        BudgetCon slack
+     2            5857.892915                 H(S48)           Obj_Z2 artif
+     3            5856.508686                 H(S37)                 H(S01)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.24 ticks)
+*     0+    0                         4708.0537     7777.0858            65.19%
+Found incumbent of value 4708.053700 after 0.00 sec. (0.24 ticks)
+      0     0     5856.5087     2     4708.0537     5856.5087        3   24.39%
+*     0+    0                         5786.0543     5856.5087             1.22%
+Found incumbent of value 5786.054300 after 0.00 sec. (0.29 ticks)
+      0     0     5810.4724     3     5786.0543       Cuts: 3        8    0.42%
+      0     0     5793.9326     4     5786.0543       Cuts: 2       11    0.14%
+      0     0        cutoff           5786.0543     5786.0543       11    0.00%
+Elapsed time = 0.02 sec. (0.50 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  2
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.50 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.50 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.50 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5786.054300    (11 iterations, 0 nodes)
+
+Best possible:        5786.054300
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.374
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g6
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 5.908E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.376
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 38 columns, and 59 nonzeros.
+Reduced MIP has 33 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 39 columns, and 62 nonzeros.
+Reduced MIP has 33 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Clique table members: 7.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 35 columns, and 48 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6033.386214                 H(S01)        BudgetCon slack
+     2            5812.298313                 H(S37)           Obj_Z2 artif
+     3            5811.230266                 H(S48)                 H(S01)
+     4            5728.626819                 H(S25)                 H(S37)
+     5            5714.419687                 H(S15)                 H(S48)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.25 ticks)
+*     0+    0                         2872.0605     7777.0858           170.78%
+Found incumbent of value 2872.060500 after 0.00 sec. (0.25 ticks)
+      0     0     5714.4197     4     2872.0605     5714.4197        5   98.97%
+*     0+    0                         5587.0599     5714.4197             2.28%
+Found incumbent of value 5587.059900 after 0.00 sec. (0.30 ticks)
+      0     0     5637.4614     5     5587.0599       Cuts: 5        8    0.90%
+      0     0     5611.6408     4     5587.0599       Cuts: 9       15    0.44%
+      0     0        cutoff           5587.0599     5587.0599       15    0.00%
+Elapsed time = 0.02 sec. (0.52 ticks, tree = 0.01 MB)
+
+Mixed integer rounding cuts applied:  2
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.52 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.52 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.52 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5587.059900    (15 iterations, 0 nodes)
+
+Best possible:        5587.059900
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.445
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g7
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 6.456E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.447
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 4 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 37 columns, and 57 nonzeros.
+Reduced MIP has 32 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.07 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 38 columns, and 60 nonzeros.
+Reduced MIP has 32 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 34 columns, and 46 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6014.960982                 H(S38)        BudgetCon slack
+     2            5757.233258                 H(S24)           Obj_Z2 artif
+     3            5416.012802                 H(S14)                 H(S38)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.23 ticks)
+*     0+    0                         2036.0648     7777.0858           281.97%
+Found incumbent of value 2036.064800 after 0.00 sec. (0.23 ticks)
+      0     0     5416.0128     3     2036.0648     5416.0128        3  166.00%
+*     0+    0                         4963.0655     5416.0128             9.13%
+Found incumbent of value 4963.065500 after 0.00 sec. (0.27 ticks)
+*     0+    0                         5262.0655     5416.0128             2.93%
+Found incumbent of value 5262.065500 after 0.00 sec. (0.30 ticks)
+      0     0     5339.5775     3     5262.0655       Cuts: 5        5    1.47%
+*     0+    0                         5264.0661     5339.5775             1.43%
+Found incumbent of value 5264.066100 after 0.00 sec. (0.39 ticks)
+      0     0     5299.3689     8     5264.0661       Cuts: 7       10    0.67%
+      0     0        cutoff           5264.0661     5264.0661       10    0.00%
+Elapsed time = 0.00 sec. (0.52 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+Mixed integer rounding cuts applied:  3
+Zero-half cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.52 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.52 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.52 ticks)
+
+
+Proven optimal solution
+MIP Solution:         5264.066100    (10 iterations, 0 nodes)
+
+Best possible:        5264.066100
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.506
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g8
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 7.004E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.509
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 4 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 37 columns, and 57 nonzeros.
+Reduced MIP has 32 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.07 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 2 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 38 columns, and 60 nonzeros.
+Reduced MIP has 32 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Clique table members: 4.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 34 columns, and 46 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            6014.960982                 H(S38)        BudgetCon slack
+     2            5622.082735                 H(S30)           Obj_Z2 artif
+     3            4923.179992                 H(S40)                 H(S38)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0858           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.24 ticks)
+*     0+    0                         2481.0711     7777.0858           213.46%
+Found incumbent of value 2481.071100 after 0.00 sec. (0.24 ticks)
+      0     0     4923.1800     1     2481.0711     4923.1800        3   98.43%
+*     0+    0                         4908.0701     4923.1800             0.31%
+Found incumbent of value 4908.070100 after 0.00 sec. (0.28 ticks)
+      0     0        cutoff           4908.0701                      5     --- 
+Elapsed time = 0.03 sec. (0.33 ticks, tree = 0.01 MB)
+
+Clique cuts applied:  1
+Cover cuts applied:  1
+Flow cuts applied:  1
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (0.33 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (0.33 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.03sec (det. 0.33 ticks)
+
+
+Proven optimal solution
+MIP Solution:         4908.070100    (5 iterations, 0 nodes)
+
+Best possible:        4908.070100
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.591
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g9
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 7.552E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.593
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 5 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 5 rows, 36 columns, and 55 nonzeros.
+Reduced MIP has 31 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.08 ticks)
+Found incumbent of value 1686.079500 after 0.00 sec. (0.10 ticks)
+Probing fixed 1 vars, tightened 0 bounds.
+Probing time = 0.00 sec. (0.01 ticks)
+Cover probing fixed 0 vars, tightened 1 bounds.
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 3 columns.
+MIP Presolve added 3 rows and 3 columns.
+Reduced MIP has 6 rows, 36 columns, and 56 nonzeros.
+Reduced MIP has 30 binaries, 6 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.06 ticks)
+Probing time = 0.00 sec. (0.01 ticks)
+Clique table members: 5.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 16 threads.
+Parallel mode: deterministic, using up to 3 threads for parallel tasks at root LP.
+Tried aggregator 1 time.
+LP Presolve eliminated 4 rows and 4 columns.
+Reduced LP has 2 rows, 32 columns, and 42 nonzeros.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Iteration      Dual Objective            In Variable           Out Variable
+     1            5730.463911                 H(S35)        BudgetCon slack
+     2            4534.800231                 H(S42)           Obj_Z2 artif
+     3            3926.696379                 H(S46)                 H(S35)
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (0.03 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                         1686.0795     7777.0840           361.25%
+Found incumbent of value 1686.079500 after 0.00 sec. (0.24 ticks)
+*     0+    0                         1857.0767     7777.0840           318.78%
+Found incumbent of value 1857.076700 after 0.00 sec. (0.24 ticks)
+      0     0     3926.6964     2     1857.0767     3926.6964        3  111.45%
+*     0+    0                         3451.0770     3926.6964            13.78%
+Found incumbent of value 3451.077000 after 0.00 sec. (0.28 ticks)
+      0     0     3846.0206     6     3451.0770       Cuts: 7        7   11.44%
+*     0+    0                         3538.0770     3846.0206             8.70%
+Found incumbent of value 3538.077000 after 0.00 sec. (0.40 ticks)
+      0     0     3713.9414     4     3538.0770       Cuts: 7       15    4.97%
+*     0+    0                         3564.0761     3713.9414             4.20%
+Found incumbent of value 3564.076100 after 0.03 sec. (0.55 ticks)
+      0     0        cutoff           3564.0761     3564.0761       15    0.00%
+Elapsed time = 0.03 sec. (0.55 ticks, tree = 0.01 MB)
+
+Cover cuts applied:  1
+Flow cuts applied:  1
+Mixed integer rounding cuts applied:  2
+Gomory fractional cuts applied:  2
+
+Root node processing (before b&c):
+  Real time             =    0.03 sec. (0.55 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.03 sec. (0.55 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.03sec (det. 0.55 ticks)
+
+
+Proven optimal solution
+MIP Solution:         3564.076100    (15 iterations, 0 nodes)
+
+Best possible:        3564.076100
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.667
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S2_TransitConn
+---       grid = g10
+---   5 rows  38 columns  90 non-zeroes
+---   35 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.100E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.439E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.669
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 7 rows and 41 columns.
+MIP Presolve added 3 rows and 3 columns.
+MIP Presolve modified 16 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.08 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.09 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.09 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.09 ticks)
+
+
+Proven optimal solution
+MIP Solution:         1503.081000    (0 iterations, 0 nodes)
+
+Best possible:        1503.081000
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.718
+--- Project.gms(85) 4 Mb
+--- Generating MIP model MaxRes
+--- Project.gms(96) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---   3 rows  16 columns  33 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.000E+05, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.720
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Found incumbent of value 0.000000 after 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 16 columns.
+MIP Presolve modified 29 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2289.000000    (0 iterations, 0 nodes)
+
+Best possible:        2289.000000
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model MaxRes
+--- Solver did not provide marginals for model MaxRes
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.768
+--- Project.gms(85) 4 Mb
+--- Generating MIP model MaxJobs
+--- Project.gms(100) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---   3 rows  16 columns  33 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 8.000E+05, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E+00, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.770
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Found incumbent of value 0.000000 after 0.00 sec. (0.00 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 2 rows and 16 columns.
+MIP Presolve modified 28 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.02 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.02 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:          216.000000    (0 iterations, 0 nodes)
+
+Best possible:         216.000000
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model MaxJobs
+--- Solver did not provide marginals for model MaxJobs
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.820
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g0
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.710E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.822
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 25 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2289.017100    (0 iterations, 0 nodes)
+
+Best possible:        2289.017100
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.870
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g1
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.755E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.873
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.923
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g2
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.800E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.927
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:03.976
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g3
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.845E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:03.979
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.027
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g4
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.890E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:04.029
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.076
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g5
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.935E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:04.079
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.131
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g6
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 1.980E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:04.134
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.02sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.179
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g7
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.025E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:04.182
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.228
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g8
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.070E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:04.231
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.275
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g9
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.115E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:04.278
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 23 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.330
+--- Project.gms(85) 4 Mb
+--- Generating MIP model EpsModel
+--- Project.gms(106) 4 Mb
+--- LOOPS sc = S3_TransitRepl
+---       grid = g10
+---   5 rows  17 columns  37 non-zeroes
+---   14 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.160E+02, 8.000E+05] - Zero values observed as well
+--- Bound     [min, max] : [ 1.000E+00, 1.000E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 1.000E-04, 1.414E+05]
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:04.332
+
+IBM ILOG CPLEX   54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+
+*** This solver runs with a community license.
+--- GMO setup time: 0.00s
+--- GMO memory 0.50 Mb (peak 0.50 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.0 link memory 0.00 Mb (peak 0.00 Mb)
+--- Starting Cplex
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Advance                                 2
+CPXPARAM_Simplex_Display                         2
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Pool_Capacity                       0
+CPXPARAM_Preprocessing_QCPDuals                  0
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+Generic callback                                 0x50
+Tried aggregator 1 time.
+MIP Presolve eliminated 4 rows and 17 columns.
+MIP Presolve modified 29 coefficients.
+All rows and columns eliminated.
+Presolve time = 0.00 sec. (0.01 ticks)
+
+Root node processing (before b&c):
+  Real time             =    0.00 sec. (0.01 ticks)
+Parallel b&c, 16 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    0.00 sec. (0.01 ticks)
+
+--- MIP status (101): integer optimal solution.
+--- Cplex Time: 0.00sec (det. 0.01 ticks)
+
+
+Proven optimal solution
+MIP Solution:         2250.021600    (0 iterations, 0 nodes)
+
+Best possible:        2250.021600
+Absolute gap:            0.000000
+Relative gap:            0.000000
+
+--- Reading solution for model EpsModel
+--- Solver did not provide marginals for model EpsModel
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:04.378
+--- Project.gms(124) 4 Mb
+--- GDX File (execute_unload) C:\Users\samto\OneDrive - USU\CEE6410\CEE6410 Project\Project\Results.gdx
+--- Project.gms(125) 4 Mb
+
+GDXXRW           54.6.0 38ab6eeb Oct 14, 2026          WEI x86 64bit/MS Window
+Input file : C:\Users\samto\OneDrive - USU\CEE6410\CEE6410 Project\Project\Results.gdx
+Output file: C:\Users\samto\OneDrive - USU\CEE6410\CEE6410 Project\Project\Results.xlsx
+Adding new sheet: SelectedHubs
+Total time = 2329 Ms
+*** Status: Normal completion
+--- Job Project.gms Stop 12/16/26 18:07:36 elapsed 0:00:06.865
+Cannot delete directory: 225i
+Cannot delete directory: 225i
+Cannot delete directory: 225i
+Cannot delete directory: 225i
+Cannot delete directory: 225i
+*** Error: Cannot delete process directory: 225i
